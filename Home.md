@@ -1,3 +1,3 @@
-Welcome to the forked teia-docs wiki!
+New Wiki Home
 
-I don't really need the wiki files here, to work on the actions sync.
+Just testing. Try now.
