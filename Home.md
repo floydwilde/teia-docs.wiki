@@ -7,4 +7,4 @@ wiki repo.
 
 What happens when someone uses the GitHub UI to edit a document?
 
-Updating from the GitHub UI.
+Updating from the GitHub UI again.
