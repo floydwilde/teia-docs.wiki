@@ -1,14 +1,22 @@
-# Welcome to the Teia Docs Wiki
+# Don't Worry This Is A Placeholder
 
-This is a local edit made in a branch.
+This file will not wipe out the wiki.
 
-With this action, files are updated in the main repo and then pushed to the
-wiki repo.
+The wiki is a seperate repo, and will need to be synced up manually to this
+folder after this PR is accepted.
 
-What happens when someone uses the GitHub UI to edit a document?
+Before merging this PR create a branch in the wiki repo like this:
 
-Updating from the GitHub UI again.
+```
+teia-docs.wiki [master|✔]
+$ git checkout -b pre-wiki-sync-action-pr
+Switched to a new branch 'pre-wiki-sync-action-pr'
+teia-docs.wiki [pre-wiki-sync-action-pr L|✔] 
+$ git push origin pre-wiki-sync-action-pr
+Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
+To https://github.com/floydwilde/teia-docs.wiki.git
+ * [new branch]      pre-wiki-sync-action-pr -> pre-wiki-sync-action-pr
+```
 
-This edit is from the GitHub repository browser interface. Where you can also edit documents.  Not to be confused with the Wiki interface which is different.
-
-When you use the browser interface, it also gives you the option of creating a Pull Request.  Although I think of it more as a Merge Request when you are merging a change from a branch in the same repository. 
+This will allow you to restore the wiki if you accidently commit this file to
+the master branch.
