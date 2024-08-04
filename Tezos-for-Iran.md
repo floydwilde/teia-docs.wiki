@@ -14,7 +14,7 @@ This contract is the same type of contract that is also used for the SavePakista
 Currently, there is only one donation address to wich the above mentioned donation address withdraws to 
 (tz2XPwV4gWN5oereTidtqMvn9KDZtyph41WC). All funds sent to this address will be ramped off to Organisations that focus on supporting the iranian fight for freedom and documenting human rights issues in Iran. 
 
-The address is handled by [SimonSays](https://twitter.com/0xSimonSays) of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
+The address is handled by Omar of [Crypto for Charity](https://www.cryptoforcharity.io/donate-crypto)
 
 ## How to contribute
 
@@ -59,6 +59,7 @@ going forward, more orgs and causes could be added to the fund/split. If you hav
 
 - **transaction03: January 6th 2023:** [2377.782402 tez sent to Crypto4Charities Offramping account](https://tzkt.io/op1EjJkqrL6694oHV2hiz22CJqEzRmXAPwZhG62cXHdGoxHjpBp/11342041/3)
 
+- **transaction04: August 18th, 2023** [1029.112357 tez sent to Crypto4Charities Offramping account](https://tzkt.io/oockXGZEUqvSNhMRFYcsEdSbs4j7Qp5My8YSDjG8jEK8ngqwKnA/12334497/0)
 
 
  
